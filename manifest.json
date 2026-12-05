@@ -1,0 +1,15 @@
+{
+  "name": " Concave and Convex Mirror Lab Educational Game",
+  "short_name": " Concave and Convex Mirror Prototype",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "backgroundcolor": "#000000",
+  "themecolor": "#000000",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512*512",
+      "type": "image/png"
+    }
+  ]
+}
