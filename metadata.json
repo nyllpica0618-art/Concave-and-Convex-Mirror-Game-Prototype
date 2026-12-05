@@ -1,0 +1,6 @@
+{
+  "name": "Mirror Lab: Explore Concave and Convex Mirrors",
+  "description": "An offline 2.5D educational simulation and interactive learning game for Waves and Optics covering image formation in concave and convex spherical mirrors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
